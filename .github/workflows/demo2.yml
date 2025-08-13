@@ -1,0 +1,20 @@
+# This is a basic workflow to help you get started with Actions
+
+name: Deployment test
+
+# Controls when the workflow will run
+on: push
+Jobs: 
+    deploy: 
+        runs-on: ubuntu-latest
+        steps:
+            - name: Get Code
+              uses: actions/checkout@v5
+            - name: Install Dependencies 
+              run: npm install 
+            - name: Run Test
+              run: npm test 
+            - name: Build code
+            - name: Deploy code
+              run: echo 'deployed'
+      
